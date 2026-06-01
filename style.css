@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+  background: #111827;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Home */
+#home {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 120px 20px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+/* Project cards */
+.project-box {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  transform: translateY(-10px);
+}
+
+/* Animation start state */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+}
